@@ -1,0 +1,14 @@
+# URLs on this site that other sites link to or embed, from grepping
+# ../3dlg-hcvc.github.io ../ML-SFU ../aicrv.github.io ../gruvi_site ../sfu-natlang.github.io
+# Plus the project sites under this domain that live in other repos.
+https://angelxuanchang.github.io/
+https://angelxuanchang.github.io/files/angel.jpg
+https://angelxuanchang.github.io/files/bioscanclip.png
+https://angelxuanchang.github.io/files/duoduoclip.png
+https://angelxuanchang.github.io/files/hm3dsem.png
+https://angelxuanchang.github.io/files/omage.png
+https://angelxuanchang.github.io/files/singapo.png
+https://angelxuanchang.github.io/files/vigil3d.png
+https://angelxuanchang.github.io/nlp-class/
+https://angelxuanchang.github.io/cmpt839/sp2025
+https://angelxuanchang.github.io/cmpt839/sp2026

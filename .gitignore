@@ -46,3 +46,4 @@ _verify/live/
 _verify/out/
 .DS_Store
 _verify/.venv/
+_verify/baseline_fixed/
