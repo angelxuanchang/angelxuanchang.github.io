@@ -4,11 +4,12 @@
 
 | Phase | State |
 |---|---|
-| 0 Baseline | Done. Tags `docpad-final-src` and `docpad-final-build` created locally (not pushed yet). Live site == `master`, byte for byte, on all 6 pages. |
+| 0 Baseline | Done. Tags `docpad-final-src` and `docpad-final-build` pushed. Live site == `master`, byte for byte, on all 6 pages. |
 | 1–4 Scaffold, assets, data, templates | Done on branch `jekyll`. Gates 1–4 pass. |
 | 5 Behavior/visual/links | Done. `_verify/run_all.sh local` passes: 281 static files byte-identical; 6/6 pages structurally identical (after §5); 16/16 publication filter states identical; 18/18 screenshots pixel-identical; no new broken links. |
-| 6 Cutover | Step 1 (cleanup) done and re-verified. **Steps 2–4 (push, switch the Pages branch) need you.** |
-| 7–8 | Not started. |
+| 6 Cutover | Done 2026-12-13: `source` pushed, Pages switched to `source` / root. |
+| 7 Live verification | Done 2026-12-13. `_verify/run_all.sh live` passes: 292/292 files live and byte-identical, 11/11 hotlinks and project sites return 200, 6/6 pages structurally identical, 16/16 filter states, 18/18 screenshots pixel-identical. |
+| 8 Stabilize | Pending: first real content update through the new flow; optionally move the source onto `master`. Rollback until then: Pages branch → `master`. |
 
 Found while implementing (now handled in the code):
 - GitHub Pages applies the `jekyll-theme-primer` theme by default, which adds `/assets/css/style.css`. Fixed with `theme: null` in `_config.yml`.
