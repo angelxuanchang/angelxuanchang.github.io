@@ -1,0 +1,12 @@
+{%- comment -%}
+  All papers grouped by year, newest year first. Year = p.year if set, else
+  the first 4 characters of p.date.
+{%- endcomment -%}
+{%- capture years -%}{%- for p in site.data.pubs -%}{{ p.year | default: p.date | slice: 0, 4 }}{% unless forloop.last %},{% endunless %}{%- endfor -%}{%- endcapture -%}
+{%- assign years = years | split: "," | uniq | sort | reverse -%}
+{%- for year in years %}
+        <div class="year">
+          <h3>{{ year }}</h3>
+          {%- include pubs.html mode="year" year=year %}
+        </div>
+{%- endfor %}

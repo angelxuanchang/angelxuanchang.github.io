@@ -1,0 +1,41 @@
+{%- comment -%}
+  A list of papers, in pubs.json order. Loops over ALL of site.data.pubs so that
+  forloop.index0 gives each paper's global id; the mode selects which to show:
+    mode="latest"              papers tagged "latest"
+    mode="topic" topic=<t>     refereed/preprint papers matching any of t.tagsets
+                               (a tagset matches if the paper has every tag in it,
+                               and none of the tags written as "!tag")
+    mode="year"  year=<yyyy>   papers from that year (p.year, else date[0:4])
+{%- endcomment -%}
+{%- for p in site.data.pubs -%}
+  {%- assign idx = forloop.index0 -%}
+  {%- assign show = false -%}
+  {%- case include.mode -%}
+  {%- when "latest" -%}
+    {%- if p.tags contains "latest" -%}{%- assign show = true -%}{%- endif -%}
+  {%- when "topic" -%}
+    {%- if p.tags -%}
+    {%- if p.venue contains "conference" or p.venue contains "journal" or p.venue contains "preprint" -%}
+      {%- for set in include.topic.tagsets -%}
+        {%- assign ok = true -%}
+        {%- for t in set -%}
+          {%- assign first = t | slice: 0 -%}
+          {%- if first == "!" -%}
+            {%- assign neg = t | remove_first: "!" -%}
+            {%- if p.tags contains neg -%}{%- assign ok = false -%}{%- endif -%}
+          {%- else -%}
+            {%- unless p.tags contains t -%}{%- assign ok = false -%}{%- endunless -%}
+          {%- endif -%}
+        {%- endfor -%}
+        {%- if ok -%}{%- assign show = true -%}{%- endif -%}
+      {%- endfor -%}
+    {%- endif -%}
+    {%- endif -%}
+  {%- when "year" -%}
+    {%- assign y = p.year | default: p.date | slice: 0, 4 -%}
+    {%- if y == include.year -%}{%- assign show = true -%}{%- endif -%}
+  {%- endcase -%}
+  {%- if show %}
+{% include pub.html pub=p idx=idx %}
+  {%- endif -%}
+{%- endfor %}

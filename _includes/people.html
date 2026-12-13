@@ -1,0 +1,14 @@
+{%- comment -%} Grid of people. Param: people (array of site.data.people entries). {%- endcomment %}
+        <div class="photos">
+        {%- for p in include.people %}
+            <div class="photo">
+              {%- if p.photo %}
+              <img src="{{ p.photo | escape }}" alt="{{ p.name | escape }}" class="img-responsive" style="width: 300px;"/>
+              &nbsp;
+              {%- endif %}
+              {% if p.web %}<a href="{{ p.web | escape }}">{{ p.name | escape }}</a>{% else %}{{ p.name | escape }}{% endif %}
+              {% if p.details %} ({{ p.details }}){% endif %}
+              {% if p.visitor %} - Visiting {{ p.visitor }}{% endif %}
+            </div>
+        {%- endfor %}
+        </div>

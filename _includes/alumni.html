@@ -1,0 +1,24 @@
+{%- comment -%}
+  Alumni list. Params: people (array), tag (optional). An alumni entry is
+  either a string, or {name, description, thesis}; a named entry is shown
+  only when its name equals tag.
+{%- endcomment -%}
+        {%- for p in include.people %}
+        <div>
+            {% if p.web %}<a href="{{ p.web | escape }}">{{ p.name | escape }}</a>{% else %}{{ p.name | escape }}{% endif %}
+            {%- for entry in p.alumni %}
+                {%- assign kind = entry | jsonify | slice: 0 -%}
+                {%- if kind == '"' %}
+                ({{ entry }})
+                {%- else %}
+                  {%- if entry.name == nil or entry.name == include.tag %}
+                    ({{ entry.description }})
+                    {%- if entry.thesis %}
+                      , Thesis: <a href="{{ entry.thesis.url | escape }}"><i>{{ entry.thesis.title | escape }}</i></a>
+                    {%- endif %}
+                  {%- endif %}
+                {%- endif %}
+            {%- endfor %}
+            <br/>
+        </div>
+        {%- endfor %}

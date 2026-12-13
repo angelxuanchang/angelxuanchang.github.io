@@ -1,0 +1,27 @@
+---
+title: "Angel Xuan Chang - News"
+layout: "default"
+active_page: news
+---
+
+{% include navbar.html %}
+
+{% include intro.html %}
+
+<div class="row">
+  <div class="col-sm-12">
+    <div class="panel panel-default">
+      <div class="panel-heading">
+        <h2>News</h2>
+      </div>
+      <div class="panel-body">
+        <ul>
+            {%- for n in site.data.news %}
+              <li>{{ n.date | escape }} - {{ n.description }}</li>
+            {%- endfor %}
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>

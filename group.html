@@ -1,0 +1,82 @@
+---
+title: "SFU 3D Language Group"
+layout: "default"
+active_page: group
+---
+
+{% include navbar.html %}
+
+<div class="row">
+  <div class="col-sm-12">
+
+    {%- comment -%}
+      Sort people into sections by their tags / alumni_group, keeping the
+      order of _data/people.json.
+    {%- endcomment -%}
+    {%- assign no_people = "" | split: "" -%}
+    {%- assign phd = no_people -%}{%- assign masters = no_people -%}{%- assign undergrad = no_people -%}{%- assign visitor = no_people -%}
+    {%- assign alumni_vistor = no_people -%}{%- assign alumni_sfu_phd = no_people -%}{%- assign alumni_sfu_msc = no_people -%}
+    {%- assign alumni_sfu_undergrad = no_people -%}{%- assign alumni_sfu_other = no_people -%}
+    {%- for pair in site.data.people -%}
+      {%- assign x = pair[1] -%}
+      {%- if x.tags contains "student" -%}
+        {%- if x.tags contains "PhD" -%}{%- assign phd = phd | push: x -%}{%- endif -%}
+        {%- if x.tags contains "Master" -%}{%- assign masters = masters | push: x -%}{%- endif -%}
+        {%- if x.tags contains "Undergrad" -%}{%- assign undergrad = undergrad | push: x -%}{%- endif -%}
+      {%- endif -%}
+      {%- if x.tags contains "visitor" -%}{%- assign visitor = visitor | push: x -%}{%- endif -%}
+      {%- if x.tags contains "alumni" -%}
+        {%- if x.alumni_group contains "visitor" -%}
+          {%- assign alumni_vistor = alumni_vistor | push: x -%}
+        {%- else -%}
+          {%- if x.alumni_group contains "PhD" -%}{%- assign alumni_sfu_phd = alumni_sfu_phd | push: x -%}{%- endif -%}
+          {%- if x.alumni_group contains "Master" -%}{%- assign alumni_sfu_msc = alumni_sfu_msc | push: x -%}{%- endif -%}
+          {%- if x.alumni_group contains "undergrad" -%}{%- assign alumni_sfu_undergrad = alumni_sfu_undergrad | push: x -%}{%- endif -%}
+          {%- unless x.alumni_group contains "PhD" or x.alumni_group contains "Master" or x.alumni_group contains "undergrad" -%}
+            {%- assign alumni_sfu_other = alumni_sfu_other | push: x -%}
+          {%- endunless -%}
+        {%- endif -%}
+      {%- endif -%}
+    {%- endfor %}
+
+    <div class="panel panel-default">
+      <div class="panel-heading">
+        <h2>3D Language Group</h2>
+      </div>
+      <div class="panel-body">
+        <h3>Current Students</h3>
+        <h4>PhD Students</h4>
+         {% include people.html people=phd %}
+         <br/>
+        {%- if masters.size > 0 %}
+        <h4>Master Students</h4>
+         {% include people.html people=masters %}
+         <br/>
+        {%- endif %}
+        {%- if undergrad.size > 0 %}
+        <h4>Undergraduate Students</h4>
+         {% include people.html people=undergrad %}
+         <br/>
+        {%- endif %}
+        {%- if visitor.size > 0 %}
+        <h4>Visiting Students</h4>
+         {% include people.html people=visitor %}
+         <br/>
+        {%- endif %}
+      </div>
+      <div class="panel-body">
+        <h3>Alumni</h3>
+          <h4>PhD Students</h4>
+          {% include alumni.html people=alumni_sfu_phd %}
+          <h4>Masters Students</h4>
+          {% include alumni.html people=alumni_sfu_msc tag='MSc' %}
+          <h4>Undergraduate Students</h4>
+          {% include alumni.html people=alumni_sfu_undergrad tag='undergrad' %}
+          <h4>Visiting and Other Students</h4>
+           {% include alumni.html people=alumni_vistor %}
+           {% include alumni.html people=alumni_sfu_other %}
+      </div>
+     </div>
+
+  </div>
+</div>

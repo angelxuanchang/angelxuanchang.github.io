@@ -45,3 +45,4 @@ _verify/baseline/
 _verify/live/
 _verify/out/
 .DS_Store
+_verify/.venv/

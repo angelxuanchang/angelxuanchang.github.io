@@ -1,0 +1,51 @@
+{%- comment -%}
+  One paper. Params: pub (an entry of site.data.pubs), idx (its position in
+  site.data.pubs; gives the element id pub_<idx> on every page).
+{%- endcomment -%}
+{%- assign p = include.pub -%}
+          <div class="row paper vertical-center" id="pub_{{ include.idx }}" data-maintags="{{ p.venue | join: ',' | escape }}" data-tags="{{ p.tags | join: ',' | escape }}">
+            <div class="col-sm-3 paper-img">
+            {%- if p.img %}
+              <a href="{{ p.web | default: p.pdf | escape }}"><img src="{{ p.img | escape }}" alt="{{ p.title | escape }}" class="img-responsive" style="width: 300px;"/></a>
+              &nbsp;
+            {%- endif %}
+            </div>
+            <div class="col-sm-9">
+              <h4 class="red">
+                {% if p.web %}<a href="{{ p.web | escape }}">{% endif %}
+                {{ p.title | escape }}
+                {% if p.web %}</a>{% endif %}
+              </h4>
+              {%- for aname in p.authors -%}
+                {%- assign last = aname | slice: -1 -%}
+                {%- if last == "*" or last == "†" -%}
+                  {%- assign n = aname.size | minus: 1 -%}
+                  {%- assign a = aname | slice: 0, n -%}
+                  {%- assign m = last -%}
+                {%- else -%}
+                  {%- assign a = aname -%}
+                  {%- assign m = "" -%}
+                {%- endif -%}
+                {%- if forloop.last -%}{%- assign sep = "<br>" -%}{%- else -%}{%- assign sep = ", " -%}{%- endif -%}
+                {%- assign person = site.data.people[a] %}
+                {% if person -%}
+                  {%- if person.special %}<b>{% endif %}
+                  {% if person.web %}<a href="{{ person.web | escape }}">{{ person.name | escape }}{{ m }}</a>{% else %}{{ person.name | escape }}{{ m }}{% endif %}{{ sep }}
+                  {%- if person.special %}</b>{% endif %}
+                {%- else -%}
+                  {{ a | escape }}{{ m }}{{ sep }}
+                {%- endif -%}
+              {%- endfor %}
+              {{ p.text }}<br>
+              {%- assign n = 0 -%}
+              {%- assign kinds = "pdf,bib,code,data,video,slides,poster,benchmark,demo,post,challenge" | split: "," -%}
+              {%- for k in kinds -%}
+                {%- if p[k] %}
+                   {% if n > 0 %} | {% endif %}
+                   <a href="{{ p[k] | escape }}">{{ k }}</a>
+                   {%- assign n = n | plus: 1 -%}
+                {%- endif -%}
+              {%- endfor %}
+              {% if p.web %} | <a href="{{ p.web | escape }}">webpage</a> {% endif %}
+            </div>
+          </div>

@@ -1,0 +1,43 @@
+---
+title: "Angel Xuan Chang"
+layout: "default"
+active_page: home
+---
+
+{% include navbar.html %}
+
+{% include intro.html news_limit=6 %}
+
+<div class="row">
+  <div class="col-sm-12">
+
+    <div class="panel panel-default">
+      <div class="panel-heading">
+        <h2>Recent Papers</h2>
+      </div>
+      <div class="panel-body">
+      {%- include pubs.html mode="latest" %}
+       <a href="pubsall.html">More...</a>
+      </div>
+    </div>
+
+    <div class="panel panel-default">
+      <div class="panel-heading">
+        <h2>Research Themes</h2>
+        <ul>
+        {%- for topic in site.data.topics %}
+          <li class="oneline-li"><a href="#{{ topic.name | escape }}">{{ topic.name | escape }}</a></li>
+        {%- endfor %}
+        </ul>
+      </div>
+      {%- for topic in site.data.topics %}
+      <div class="panel-body">
+        <a name="{{ topic.name | escape }}"></a>
+        <h3>{{ topic.name | escape }}</h3>
+        {%- include pubs.html mode="topic" topic=topic %}
+      </div>
+      {%- endfor %}
+    </div>
+
+  </div>
+</div>
