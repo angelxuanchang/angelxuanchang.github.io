@@ -52,6 +52,19 @@
     "tags": ["3d", "articulations", "latest"]
   },
   {
+    "date": "2026-11",
+    "title": "RoomTokens: Masked Diffusion over Structured Tokens for Indoor Scene Synthesis",
+    "authors": [
+      "XiaohaoSun",
+      "angel"
+    ],
+    "text": "arXiv:2611.30219 [cs.CV]",
+    "web": "https://3dlg-hcvc.github.io/RoomToken/",
+    "pdf": "https://arxiv.org/abs/2611.30219",
+    "venue": ["vision", "preprint"],
+    "tags": ["3d", "scene", "synthesis", "latest"]
+  },
+  {
     "date": "2026-10",
     "title": "Distilling the Shape of Uncertainty: What On-Policy Distillation Learns and How to Predict It",
     "authors": [
