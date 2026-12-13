@@ -22,8 +22,5 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
-  - node_modules
-  - src
-  - docpad.coffee
-  - package.json
+  - _verify
   - "**/.DS_Store"
