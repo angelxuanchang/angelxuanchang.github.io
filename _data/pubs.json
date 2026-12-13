@@ -53,6 +53,23 @@
   },
   {
     "date": "2026-10",
+    "title": "Distilling the Shape of Uncertainty: What On-Policy Distillation Learns and How to Predict It",
+    "authors": [
+      "ShipingYang",
+      "ChuanqiTang",
+      "Hossein Hajimirsadeghi",
+      "Layla El Asri",
+      "Mohammad Amin Shabani",
+      "angel"
+    ],
+    "text": "arXiv:2610.39020 [cs.CL]",
+    "pdf": "https://arxiv.org/abs/2610.39020",
+    "code": "https://github.com/maybenotime/opd-esc",
+    "venue": ["nlp", "preprint"],
+    "tags": ["llm", "distillation", "latest"]
+  },
+  {
+    "date": "2026-10",
     "title": "GATOR: Generative and Agentic 3D Object Reconstruction From Casual Images",
     "authors": [
       "QiruiWu",
@@ -87,6 +104,22 @@
     "pdf": "https://arxiv.org/abs/2607.07993",
     "venue": ["nlp", "conference"],
     "tags": ["llm", "hallucination", "self-play", "latest"]
+  },
+  {
+    "date": "2026-09",
+    "title": "BarcodeMAE+: Rethinking Masked Pretraining and Global Representations for DNA Barcode Foundation Models",
+    "authors": [
+      "MonirehSafari",
+      "PabloMillanArias",
+      "ScottLowe",
+      "LilaKari",
+      "angel",
+      "GrahamTaylor"
+    ],
+    "text": "arXiv:2609.35877 [q-bio.GN]",
+    "pdf": "https://arxiv.org/abs/2609.35877",
+    "venue": ["ai", "preprint"],
+    "tags": ["bioscan", "latest"]
   },
   {
     "date": "2026-09",
