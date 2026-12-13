@@ -31,3 +31,17 @@ download/
 
 # Sublime files
 *.sublime-*
+
+# Jekyll
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+.bundle/
+vendor/
+
+# Verification working copies (regenerate with _verify/run_all.sh)
+_verify/baseline/
+_verify/live/
+_verify/out/
+.DS_Store

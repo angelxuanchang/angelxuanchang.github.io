@@ -1,0 +1,29 @@
+title: "Angel Xuan Chang"
+author: "Angel Xuan Chang"
+email: "angelx@cs.stanford.edu"
+description: "Angel Xuan Chang's Homepage"
+theme: null   # disable GitHub Pages default theme (primer)
+
+# Publication categories shown as filter badges on pubsall.html
+maintags: [nlp, vision, graphics, hci, robotics]
+
+styles:
+  - /styles/twitter-bootstrap.css
+  - /styles/style.css
+scripts:
+  - //cdnjs.cloudflare.com/ajax/libs/jquery/1.10.2/jquery.min.js
+  - //cdnjs.cloudflare.com/ajax/libs/modernizr/2.6.2/modernizr.min.js
+  - /scripts/bootstrap.min.js
+  - /scripts/script.js
+
+exclude:
+  - README.md
+  - MIGRATION_PLAN.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - src
+  - docpad.coffee
+  - package.json
+  - "**/.DS_Store"
