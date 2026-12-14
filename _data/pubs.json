@@ -30,6 +30,24 @@
   },
   {
     "date": "2026-12",
+    "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
+    "authors": [
+      "ZemingGong",
+      "AustinWang",
+      "ChuanqiTang",
+      "GrahamTaylor",
+      "angel",
+      "JoakimHaurum",
+      "ScottLowe"
+    ],
+    "text": "UniReps Workshop 2026",
+    "img": "files/ssel_structural_losses.png",
+    "pdf": "https://openreview.net/pdf?id=TWgmS7479U",
+    "venue": ["ai", "preprint"],
+    "tags": ["bioscan", "latest"]
+  },
+  {
+    "date": "2026-12",
     "title": "Functionalization via Structure Completion and Motion Rectification",
     "authors": [
       "MingruiZhao",
@@ -48,6 +66,8 @@
     "img": "files/functionalization.gif",
     "web": "https://mingrui-zhao.github.io/Functionalization/",
     "pdf": "https://arxiv.org/abs/2605.18010",
+    "code": "https://github.com/mingrui-zhao/Functionalization",
+    "data": "https://huggingface.co/datasets/zmrr/Functionalization",
     "venue": ["graphics", "conference"],
     "tags": ["3d", "articulations", "latest"]
   },
@@ -59,6 +79,7 @@
       "angel"
     ],
     "text": "arXiv:2611.30219 [cs.CV]",
+    "img": "files/roomtokens.png",
     "web": "https://3dlg-hcvc.github.io/RoomToken/",
     "pdf": "https://arxiv.org/abs/2611.30219",
     "venue": ["vision", "preprint"],
@@ -70,12 +91,14 @@
     "authors": [
       "ShipingYang",
       "ChuanqiTang",
-      "Hossein Hajimirsadeghi",
-      "Layla El Asri",
-      "Mohammad Amin Shabani",
+      "HosseinHajimirsadeghi",
+      "LaylaElAsri",
+      "MohammadAminShabani",
       "angel"
     ],
     "text": "arXiv:2610.39020 [cs.CL]",
+    "img": "files/opd-esc.png",
+    "web": "https://maybenotime.github.io/opd-esc/",
     "pdf": "https://arxiv.org/abs/2610.39020",
     "code": "https://github.com/maybenotime/opd-esc",
     "venue": ["nlp", "preprint"],
@@ -130,7 +153,9 @@
       "GrahamTaylor"
     ],
     "text": "arXiv:2609.35877 [q-bio.GN]",
+    "img": "files/barcodemae+.png",
     "pdf": "https://arxiv.org/abs/2609.35877",
+    "code": "https://github.com/bioscan-ml/BarcodeMAE",
     "venue": ["ai", "preprint"],
     "tags": ["bioscan", "latest"]
   },
@@ -149,6 +174,8 @@
     "img": "files/crownfusion.png",
     "web": "https://crownfusion.github.io/",
     "pdf": "https://link.springer.com/chapter/10.1007/978-3-032-38186-6_44",
+    "code": "https://github.com/JohanYe/CrownFusion",
+    "data": "https://data.dtu.dk/articles/dataset/FDI_16_Crown_Dataset/35039497",
     "venue": ["medical", "conference"],
     "tags": ["3d", "dental", "generation", "latest"]
   },
@@ -235,7 +262,21 @@
     "code": "https://github.com/maybenotime/RAG-SpuriousFeatures",
     "venue": ["nlp", "conference"],
     "tags": ["llm", "rag", "latest"]
-  },    
+  },
+  {
+    "date": "2020-06",
+    "title": "Scaling Diverse Language Generation for 3D Visual Grounding",
+    "authors": [
+      "AustinWang",
+      "DongchenYang",
+      "angel"
+    ],
+    "text": "arXiv:2606.20946 [cs.CL]",
+    "img": "files/vigil3d++.png",
+    "pdf": "https://arxiv.org/abs/2606.20946",
+    "venue": ["vision", "preprint"],
+    "tags": ["3d", "vl", "latest"]
+  },   
   {
     "date": "2026-06",
     "title": "Artiverse: A Diverse and Physically Grounded Dataset for Articulated Objects",
@@ -332,7 +373,7 @@
     "pdf": "https://arxiv.org/pdf/2508.18597",
     "code": "https://github.com/3dlg-hcvc/SemLayoutDiff",
     "venue": ["vision", "conference"],
-    "tags": ["3d", "scene", "synthesis", "latest"]
+    "tags": ["3d", "scene", "synthesis"]
   },
   {
     "date": "2026-03",
@@ -352,7 +393,7 @@
     "code": "https://github.com/3dlg-hcvc/hsm",
     "data": "https://huggingface.co/datasets/3dlg-hcvc/hsm",
     "venue": ["vision", "conference"],
-    "tags": ["3d", "text2scene", "latest"]
+    "tags": ["3d", "text2scene"]
   },
   {
     "date": "2026-03",
@@ -370,7 +411,7 @@
     "pdf": "http://arxiv.org/pdf/2503.14756",
     "code": "https://github.com/3dlg-hcvc/SceneEval",
     "venue": ["vision", "conference"],
-    "tags": ["3d", "evaluation", "text2scene", "latest"]
+    "tags": ["3d", "evaluation", "text2scene"]
   },
   {
     "date": "2026-03",
@@ -388,7 +429,7 @@
     "pdf": "https://arxiv.org/pdf/2409.18896",
     "code": "https://github.com/3dlg-hcvc/s2o",
     "venue": ["vision", "conference"],
-    "tags": ["3d", "articulations", "latest"]
+    "tags": ["3d", "articulations"]
   },
   {
     "date": "2025-12",
@@ -405,7 +446,7 @@
     "pdf": "https://arxiv.org/abs/2512.15931",
     "code": "https://github.com/bioscan-ml/BarcodeMamba",
     "venue": ["ai", "workshop", "preprint"],
-    "tags": ["bioscan", "latest"]
+    "tags": ["bioscan"]
   },
   {
     "date": "2025-10",
@@ -425,7 +466,7 @@
     "img": "files/bioscan-hyperbolic.png",
     "pdf": "https://arxiv.org/abs/2508.16744",
     "venue": ["ai", "workshop", "preprint"],
-    "tags": ["bioscan", "latest"]
+    "tags": ["bioscan"]
   },
   {
     "date": "2025-10",
@@ -441,7 +482,7 @@
     "pdf": "https://arxiv.org/pdf/2503.16375",
     "code": "https://github.com/3dlg-hcvc/NuiScene",
     "venue": ["vision", "conference"],
-    "tags": ["3d", "latest"]
+    "tags": ["3d"]
   },
   {
     "date": "2025-10",
@@ -459,7 +500,7 @@
     "pdf": "https://arxiv.org/pdf/2411.19492",
     "code": "https://github.com/3dlg-hcvc/diorama",
     "venue": ["vision", "conference"],
-    "tags": ["3d", "scene", "latest"]
+    "tags": ["3d", "scene"]
   },
   {
     "date": "2025-07",

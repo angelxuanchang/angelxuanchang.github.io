@@ -597,7 +597,8 @@
         "name": "MSc",
         "description": "M.Sc. Spring 2024 to Summer 2026, next SFU PhD",
         "thesis": {
-          "title": "Static to Openable Enhancement for Articulated 3D Objects"
+          "title": "Static to Openable Enhancement for Articulated 3D Objects",
+          "url": "https://summit.sfu.ca/item/41067"
         }
       }
     ],
@@ -1077,5 +1078,21 @@
   "BowenWen": {
     "name": "Bowen Wen",
     "web": "https://wenbowen123.github.io/" 
+  },
+  "MohammadAminShabani" :{ 
+    "name": "Mohammad Amin Shabani",
+    "web": "https://shabani.me/"
+  },
+  "LaylaElAsri": {
+    "name": "Layla El Asri",
+    "web": "https://speakingmachines.com/"
+  },
+  "HosseinHajimirsadeghi": {
+    "name": "Hossein Hajimirsadeghi",
+    "web": "https://hossein-h.github.io/"
+  },
+  "DongchenYang": {
+    "name": "Dongchen Yang",
+    "web": "https://www.sfu.ca/~dya78/"
   }
 }
