@@ -264,7 +264,7 @@
     "tags": ["llm", "rag", "latest"]
   },
   {
-    "date": "2020-06",
+    "date": "2026-06",
     "title": "Scaling Diverse Language Generation for 3D Visual Grounding",
     "authors": [
       "AustinWang",
@@ -1903,7 +1903,7 @@
       "chrisman"
     ],
     "text": "In Proceedings of the Fourth Workshop on Vision and Language (VL15)",
-    "pdf": "http://nlp.stanford.edu/~sebschu/pubs/schuster-krishna-chang-feifei-manning-vl15.pdf",
+    "pdf": "https://aclanthology.org/W15-2812/",
     "bib": "http://nlp.stanford.edu/~sebschu/pubs/schuster-krishna-chang-feifei-manning-vl15.bib",
     "web": "http://nlp.stanford.edu/software/scenegraph-parser.shtml",
     "img": "files/twomen.png",
@@ -1943,7 +1943,7 @@
     ],
     "text": "Proceedings of ACL 2015",
     "img": "files/lexground.png",
-    "pdf": "http://nlp.stanford.edu/pubs/chang-acl2015-lexground.pdf",
+    "pdf": "https://aclanthology.org/P15-1006/",
     "bib": "http://nlp.stanford.edu/pubs/chang-acl2015-lexground.bib",
     "web": "http://nlp.stanford.edu/data/text2scene.shtml",
     "venue": ["nlp", "conference"],
@@ -2002,7 +2002,7 @@
     ],
     "text": "Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP 2014)",
     "img": "files/spatialLearning.png",
-    "pdf": "http://nlp.stanford.edu/pubs/spatial-emnlp2014.pdf",
+    "pdf": "https://aclanthology.org/D14-1217/",
     "bib": "http://nlp.stanford.edu/pubs/spatial-emnlp2014.bib",
     "web": "http://nlp.stanford.edu/projects/text2scene.shtml",
     "venue": ["nlp", "conference"],
@@ -2037,7 +2037,7 @@
     ],
     "text": "Proceedings of the ACL 2014 Workshop on Interactive Language Learning, Visualization, and Interfaces",
     "img": "files/interactiveLearning.png",
-    "pdf": "http://nlp.stanford.edu/pubs/scenegen-aclviz2014.pdf",
+    "pdf": "https://aclanthology.org/W14-3102/",
     "bib": "http://nlp.stanford.edu/pubs/scenegen-aclviz2014.bib",
     "web": "http://nlp.stanford.edu/projects/text2scene.shtml",
     "venue": ["nlp", "workshop"],
@@ -2056,7 +2056,7 @@
     ],
     "text": "Proceedings of the ACL 2014 Workshop on Semantic Parsing",
     "img": "files/semanticParsing.png",
-    "pdf": "http://nlp.stanford.edu/pubs/scenegen-sp2014.pdf",
+    "pdf": "https://aclanthology.org/W14-2404/",
     "bib": "http://nlp.stanford.edu/pubs/scenegen-sp2014.bib",
     "web": "http://nlp.stanford.edu/projects/text2scene.shtml",
     "venue": ["nlp", "workshop"],
@@ -2159,7 +2159,7 @@
       "danj"
     ],
     "text": "Proceedings of the Conference on Empirical Methods in Natural Language Processing and Computational Natural Language Learning (EMNLP-CoNLL 2012)",
-    "pdf": "http://nlp.stanford.edu/pubs/emnlp2012-coref.pdf",
+    "pdf": "https://aclanthology.org/D12-1045/",
     "bib": "http://nlp.stanford.edu/pubs/emnlp2012-coref.bib",
     "venue": ["nlp", "conference"],
     "tags": [
@@ -2175,7 +2175,7 @@
     ],
     "text": "In Proceedings of the Eighth International Conference on Language Resources and Evaluation (LREC 2012)",
     "img": "files/sutime.png",
-    "pdf": "http://nlp.stanford.edu/pubs/lrec2012-sutime.pdf",
+    "pdf": "https://aclanthology.org/L12-1122/",
     "bib": "http://nlp.stanford.edu/pubs/lrec2012-sutime.bib",
     "poster": "http://nlp.stanford.edu/pubs/lrec2012-sutime-poster.pdf",
     "web": "http://nlp.stanford.edu/software/sutime.shtml",
@@ -2193,7 +2193,7 @@
       "angel"
     ],
     "text": "In Proceedings of the Eighth International Conference on Language Resources and Evaluation (LREC 2012)",
-    "pdf": "http://nlp.stanford.edu/pubs/crosswikis.pdf",
+    "pdf": "https://aclanthology.org/L12-1109/",
     "bib": "http://nlp.stanford.edu/pubs/crosswikis.bib",
     "slides": "http://nlp.stanford.edu/pubs/crosswikis-slides.pdf",
     "post": "https://plus.google.com/117790530324740296539/posts/VSjc4KYpug2",
@@ -2266,7 +2266,7 @@
       "danj"
     ],
     "text": "In Proceedings of the 2011 Conference on Empirical Methods in Natural Language Processing (EMNLP 2011)",
-    "pdf": "http://nlp.stanford.edu/pubs/goldtags.pdf",
+    "pdf": "https://aclanthology.org/D11-1118/",
     "bib": "http://nlp.stanford.edu/pubs/goldtags.bib",
     "poster": "http://nlp.stanford.edu/pubs/goldtags-poster.pdf",
     "data": "http://nlp.stanford.edu/pubs/goldtags-data.tar.bz2",
