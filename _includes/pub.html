@@ -6,7 +6,14 @@
           <div class="row paper vertical-center" id="pub_{{ include.idx }}" data-maintags="{{ p.venue | join: ',' | escape }}" data-tags="{{ p.tags | join: ',' | escape }}">
             <div class="col-sm-3 paper-img">
             {%- if p.img %}
-              <a href="{{ p.web | default: p.pdf | escape }}"><img src="{{ p.img | escape }}" alt="{{ p.title | escape }}" class="img-responsive" style="width: 300px;"/></a>
+              {% assign ext = p.img | split: "." | last %}
+              <a href="{{ p.web | default: p.pdf | escape }}">
+              {%- if ext == "mp4" -%}
+                <video src="{{ p.img | escape }}" autoplay loop muted playsinline preload="metadata" alt="{{ p.title | escape }}" controls class="img-responsive" style="width: 300px;"></video>
+              {%- else -%}
+                <img src="{{ p.img | escape }}" alt="{{ p.title | escape }}" class="img-responsive" style="width: 300px;"/>
+              {%- endif %}
+              </a>
               &nbsp;
             {%- endif %}
             </div>

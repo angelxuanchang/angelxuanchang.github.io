@@ -1,6 +1,46 @@
 [
   {
     "date": "2026-12",
+    "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
+    "authors": [
+      "DenysIliash",
+      "WeikunPeng",
+      "QiruiWu",
+      "SichengHe",
+      "UnnatJain",
+      "RaoFu",
+      "manolis",
+      "angel"
+    ],
+    "text": "arXiv:2612.19799 [cs.CV]",
+    "img": "files/fulldexart.mp4",
+    "web": "https://3dlg-hcvc.github.io/fulldexart/",
+    "pdf": "https://arxiv.org/abs/2612.19799",
+    "venue": ["vision","preprint"],
+    "tags": ["3d", "human-object-interaction", "latest"]
+  },
+  {
+    "date": "2026-12",
+    "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
+    "authors": [
+      "ZemingGong",
+      "AustinWang",
+      "ChuanqiTang",
+      "GrahamTaylor",
+      "angel",
+      "JoakimHaurum",
+      "ScottLowe"
+    ],
+    "text": "UniReps Workshop 2026",
+    "img": "files/ssel_structural_losses.png",
+    "web": "https://bioscan-ml.org/ssel/",
+    "pdf": "https://openreview.net/pdf?id=TWgmS7479U",
+    "code": "https://github.com/bioscan-ml/SSEL",
+    "venue": ["ai", "workshop", "preprint"],
+    "tags": ["bioscan", "latest"]
+  },
+  {
+    "date": "2026-12",
     "title": "RustMizan: A Compilable, Contamination-Aware Benchmarking Framework for Rust Vulnerabilities",
     "authors": [
       "Tarek Elsayed",
@@ -27,24 +67,6 @@
     "code": "https://github.com/sfu-rsl/rust-mizan",
     "venue": ["ml", "conference"],
     "tags": ["rust", "code vulnerability", "latest"]
-  },
-  {
-    "date": "2026-12",
-    "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
-    "authors": [
-      "ZemingGong",
-      "AustinWang",
-      "ChuanqiTang",
-      "GrahamTaylor",
-      "angel",
-      "JoakimHaurum",
-      "ScottLowe"
-    ],
-    "text": "UniReps Workshop 2026",
-    "img": "files/ssel_structural_losses.png",
-    "pdf": "https://openreview.net/pdf?id=TWgmS7479U",
-    "venue": ["ai", "preprint"],
-    "tags": ["bioscan", "latest"]
   },
   {
     "date": "2026-12",
