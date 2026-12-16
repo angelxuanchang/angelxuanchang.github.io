@@ -16,9 +16,11 @@ active_page: classes
         <h2>Classes</h2>
       </div>
       <div class="panel-body">
+        <ul>
         {%- for c in site.data.teaching %}
           <li>{{ c.term | escape }} - <a href="{{ c.url | escape }}">{{ c.name }}</a></li>
         {%- endfor %}
+        </ul>
       </div>
     </div>
 
