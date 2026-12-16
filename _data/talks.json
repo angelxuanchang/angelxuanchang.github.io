@@ -1,0 +1,437 @@
+{
+  "section": "Selected Invited Talks",
+  "talks": [
+    {
+      "id": "T54",
+      "title": "Representation learning for 3D shapes, scenes, and DNA barcodes",
+      "details": "Upcoming talk at NUS SoC Research Week",
+      "location": "Singapore",
+      "date": "2027-01-04",
+      "year": 2027
+    },
+    {
+      "id": "T53",
+      "title": "Natural language understanding and grounding in 3D environments",
+      "details": "Invited talk at Visual Computing Workshop at SFU",
+      "location": "Burnaby, BC, Canada",
+      "date": "2026-11-19",
+      "year": 2026
+    },
+    {
+      "id": "T52",
+      "title": "AI Assisted Annotation of Image Quality for Biodiversity Monitoring",
+      "details": "Talk at iBOL",
+      "location": "Bangkok, Thailand",
+      "date": "2026-11-05",
+      "year": 2026
+    },
+    {
+      "id": "T51",
+      "title": "Using machine learning for BIOSCAN",
+      "details": "Talk at iBOL Science Committee session",
+      "location": "Bangkok, Thailand",
+      "date": "2026-11-02",
+      "year": 2026
+    },
+    {
+      "id": "T50",
+      "title": "Natural language understanding and grounding in 3D environments",
+      "details": "Invited talk at ShanghaiTech",
+      "location": "Shanghai, China",
+      "date": "2026-10-26",
+      "year": 2026
+    },
+    {
+      "id": "T49",
+      "title": "Towards intelligent agents that understand language in 3D",
+      "details": "Invited talk at Oregon State University",
+      "location": "Corvallis, OR, USA",
+      "date": "2026-10-02",
+      "year": 2026
+    },
+    {
+      "id": "T48",
+      "title": "Connecting 3D and language",
+      "details": "Talk at AICan",
+      "location": "Victoria, BC, Canada",
+      "date": "2026-06-18",
+      "year": 2026
+    },
+    {
+      "id": "T47",
+      "title": "Toward large-scale interactive scene generation",
+      "details": "Invited talk at Workshop on Urban Scene Modeling. CVPR",
+      "location": "Denver, CO, USA",
+      "date": "2026-06-03",
+      "year": 2026
+    },
+    {
+      "id": "T46",
+      "title": "Assessing spatial reasoning in MLLMs",
+      "details": "Invited talk at Workshop on Multimodal Spatial Intelligence. CVPR",
+      "location": "Denver, CO, USA",
+      "date": "2026-06-03",
+      "year": 2026
+    },
+    {
+      "id": "T45",
+      "title": "Multimodal learning using DNA barcodes for biodiversity monitoring",
+      "details": "Invited talk at Vector Workshop on AI x Science/Sustainability. Canadian AI/CRV",
+      "location": "Burnaby, BC, Canada",
+      "date": "2026-05-25",
+      "year": 2026
+    },
+    {
+      "id": "T44",
+      "title": "3D - language - generation",
+      "details": "Talk at 3DV 2026 AC workshop",
+      "location": "Vancouver, BC, Canada",
+      "date": "2026-03-18",
+      "year": 2026
+    },
+    {
+      "id": "T43",
+      "title": "Towards intelligent agents that understand language in 3D",
+      "details": "Keynote at 2025 Vancouver Artificial Intelligence Blockchain Summit",
+      "location": "Vancouver, BC, Canada",
+      "date": "2025-11-15",
+      "year": 2025
+    },
+    {
+      "id": "T42",
+      "title": "Investigating 3D visual grounding",
+      "details": "Invited talk at Workshop on Scalable 3D Scene Generation and Geometric Scene Understanding. ICCV",
+      "location": "Honolulu, HI, USA",
+      "date": "2025-10-20",
+      "year": 2025
+    },
+    {
+      "id": "T41",
+      "title": "Compositional scene generation",
+      "details": "Invited talk at Workshop on Open-World 3D Scene Understanding with Foundation Models. ICCV",
+      "location": "Honolulu, HI, USA",
+      "date": "2025-10-19",
+      "year": 2025
+    },
+    {
+      "id": "T40",
+      "title": "Connecting 3D and language",
+      "details": "Invited talk at HCIO workshop",
+      "location": "Vancouver, BC, Canada",
+      "date": "2025-07-17",
+      "year": 2025
+    },
+    {
+      "id": "T39",
+      "title": "Visual grounding in 3D",
+      "details": "Invited talk at Workshop on LLM 3D-LLM/VLA at CVPR",
+      "location": "Nashville, TN, USA",
+      "date": "2025-06-12",
+      "year": 2025
+    },
+    {
+      "id": "T38",
+      "title": "Compositional scene generation",
+      "details": "Invited talk at C3DV: 3rd Workshop on Compositional 3D Vision, at CVPR",
+      "location": "Nashville, TN, USA",
+      "date": "2025-06-11",
+      "year": 2025
+    },
+    {
+      "id": "T37",
+      "title": "3D scene understanding for interactive agents",
+      "details": "Invited talk at 3D Scene Understanding Workshop at CVPR",
+      "location": "Nashville, TN, USA",
+      "date": "2025-06-11",
+      "year": 2025
+    },
+    {
+      "id": "T36",
+      "title": "Building vision-language maps for embodied AI",
+      "details": "Invited talk at Workshop on 3D Vision-Language Models for Robotics Manipulation: Opportunities and Challenges, at CVPR",
+      "location": "Nashville, TN, USA",
+      "date": "2025-06-11",
+      "year": 2025
+    },
+    {
+      "id": "T35",
+      "title": "Compositional generation of interactive scenes",
+      "details": "Invited talk at Conference on robotics and vision",
+      "location": "Calgary, AB, Canada",
+      "date": "2025-05-27",
+      "year": 2025
+    },
+    {
+      "id": "T34",
+      "title": "Connecting 3D and language",
+      "details": "Invited talk at NUS",
+      "location": "Singapore",
+      "date": "2025-04-29",
+      "year": 2025
+    },
+    {
+      "id": "T33",
+      "title": "Connecting 3D and language",
+      "details": "Talk at SIGGRAPH Asia 2024 pre-conference workshop, University of Tokyo",
+      "location": "Tokyo, Japan",
+      "date": "2024-12-02",
+      "year": 2024
+    },
+    {
+      "id": "T32",
+      "title": "Towards intelligent agents that understand language in 3D",
+      "details": "Invited talk at Workshop on AI Meets Autonomy: Vision, Language, and Autonomous Systems, at IROS (online)",
+      "location": "Abu Dhabi, UAE",
+      "date": "2024-10-14",
+      "year": 2024
+    },
+    {
+      "id": "T31",
+      "title": "Connecting 3D and language",
+      "details": "Invited talk at Vision-CAIR group, King Abdullah University of Science and Technology (online)",
+      "location": "Saudi Arabia",
+      "date": "2024-08-28",
+      "year": 2024
+    },
+    {
+      "id": "T30",
+      "title": "Connecting 3D and language",
+      "details": "Invited talk at Workshop on Advances in Language and Vision Research, at ACL (online)",
+      "location": "Bangkok, Thailand",
+      "date": "2024-08-16",
+      "year": 2024
+    },
+    {
+      "id": "T29",
+      "title": "BIOSCAN: deep learning for biodiversity monitoring",
+      "details": "Talk at AICan",
+      "location": "Banff, AB, Canada",
+      "date": "2024-06-06",
+      "year": 2024
+    },
+    {
+      "id": "T28",
+      "title": "Text-to-3D generation",
+      "details": "Invited talk at Upper Bound",
+      "location": "Edmonton, AB, Canada",
+      "date": "2024-05-24",
+      "year": 2024
+    },
+    {
+      "id": "T27",
+      "title": "Connecting 3D and language",
+      "details": "Invited talk at Seoul National University",
+      "location": "Seoul, South Korea",
+      "date": "2023-07-13",
+      "year": 2023
+    },
+    {
+      "id": "T26",
+      "title": "Connecting 3D and language",
+      "details": "Invited talk at University of Padua",
+      "location": "Padua, Italy",
+      "date": "2023-07-04",
+      "year": 2023
+    },
+    {
+      "id": "T25",
+      "title": "Reasoning with language in 3D",
+      "details": "Invited talk at the Workshop on Open-Domain Reasoning Under Multi-Modal Settings (ODRUM) at CVPR",
+      "location": "Vancouver, BC, Canada",
+      "date": "2023-06-19",
+      "year": 2023
+    },
+    {
+      "id": "T24",
+      "title": "Connecting 3D and language",
+      "details": "Invited talk at the 11th Women in Computer Vision (WiCV) workshop at CVPR",
+      "location": "Vancouver, BC, Canada",
+      "date": "2023-06-19",
+      "year": 2023
+    },
+    {
+      "id": "T23",
+      "title": "3D datasets for composable interactive environments",
+      "details": "Invited talk at the 1st Workshop on Compositional 3D Vision and Challenges at CVPR",
+      "location": "Vancouver, BC, Canada",
+      "date": "2023-06-18",
+      "year": 2023
+    },
+    {
+      "id": "T22",
+      "title": "Towards intelligent home robots",
+      "details": "Invited talk at the 2nd 3D Vision and Robotics Workshop at CVPR",
+      "location": "Vancouver, BC, Canada",
+      "date": "2023-06-18",
+      "year": 2023
+    },
+    {
+      "id": "T21",
+      "title": "Connecting 3D and language",
+      "details": "3DL Seminar, University of Chicago",
+      "location": "Chicago, IL, USA",
+      "date": "2023-02-20",
+      "year": 2023
+    },
+    {
+      "id": "T20",
+      "title": "Creating Realistic and Interactive 3D Environments",
+      "details": "Keynote at Photorealistic Image and Environment Synthesis for Computer Vision (PIES-CV) Workshop at WACV",
+      "location": "Waikoloa, HI, USA",
+      "date": "2023-01-07",
+      "year": 2023
+    },
+    {
+      "id": "T19",
+      "title": "Modular approaches to embodied AI",
+      "details": "Learning, Perception, and Abstraction for Long-Horizon Planning Workshop at CORL",
+      "location": null,
+      "date": "2022-12-15",
+      "year": 2022
+    },
+    {
+      "id": "T18",
+      "title": "Connecting 3D and language",
+      "details": "SFU-UBC AI Research Day",
+      "location": "Vancouver, BC, Canada",
+      "date": "2022-12-10",
+      "year": 2022
+    },
+    {
+      "id": "T17",
+      "title": "Grounding language to 3D",
+      "details": "SAIR (Samsung AI Research) Toronto Research Seminar, online",
+      "location": null,
+      "date": "2021-08-06",
+      "year": 2021
+    },
+    {
+      "id": "T16",
+      "title": "From language to interactive 3D environments",
+      "details": "NLP Seminar at Stanford University, online",
+      "location": null,
+      "date": "2021-07-15",
+      "year": 2021
+    },
+    {
+      "id": "T15",
+      "title": "Towards agents that can interact with 3D environments",
+      "details": "Canadian Conference on Robots and Vision",
+      "location": null,
+      "date": "2021-05-26",
+      "year": 2021
+    },
+    {
+      "id": "T14",
+      "title": "Grounding language to 3D",
+      "details": "Emerging Technologies: BC's AI Showcase, CAIDA",
+      "location": null,
+      "date": "2020-11",
+      "year": 2020
+    },
+    {
+      "id": "T13",
+      "title": "Grounding language to 3D",
+      "details": "Workshop on Advances in Language and Vision Research (ALVR) at ACL",
+      "location": null,
+      "date": "2020-07",
+      "year": 2020
+    },
+    {
+      "id": "T12",
+      "title": "Grounding language to 3D",
+      "details": "AI Seminar at University of Alberta",
+      "location": "Edmonton, AB, Canada",
+      "date": "2020-06",
+      "year": 2020
+    },
+    {
+      "id": "T11",
+      "title": "Grounding language to 3D",
+      "details": "Seminar at University of San Diego",
+      "location": "San Diego, CA, USA",
+      "date": "2020-02",
+      "year": 2020
+    },
+    {
+      "id": "T10",
+      "title": "Towards large-scale interactive environments",
+      "details": "The 2019 SUMO Workshop 360° Indoor Scene Understanding and Modeling at CVPR",
+      "location": "Long Beach, CA, USA",
+      "date": "2019-06",
+      "year": 2019
+    },
+    {
+      "id": "T9",
+      "title": "Conversational AI agents that mimic and rephrase",
+      "details": "Natural language understanding group meeting at Brown University",
+      "location": "Providence, RI, USA",
+      "date": "2019-04",
+      "year": 2019
+    },
+    {
+      "id": "T8",
+      "title": "Toward automatic generation of movies from text",
+      "details": "Beijing Film Academy Round Table",
+      "location": "Vancouver, BC, Canada",
+      "date": "2019-06",
+      "year": 2019
+    },
+    {
+      "id": "T7",
+      "title": "Keeping hard things hard",
+      "details": "RSS Workshop on New Benchmarks, Metrics, and Competitions for Robotic Learning, CMU",
+      "location": "Pittsburgh, PA, USA",
+      "date": "2018-06",
+      "year": 2018
+    },
+    {
+      "id": "T6",
+      "title": "Learning spatial priors for text to 3D scene generation",
+      "details": "Forum for Artificial Intelligence, University of Texas",
+      "location": "Austin, TX, USA",
+      "date": "2017-02",
+      "year": 2017
+    },
+    {
+      "id": "T5",
+      "title": "Text to 3D scene generation",
+      "details": "Young Researcher Seminar Series, TTIC",
+      "location": "Chicago, IL, USA",
+      "date": "2016-10",
+      "year": 2016
+    },
+    {
+      "id": "T4",
+      "title": "Text to 3D scene generation",
+      "details": "Adobe",
+      "location": "San Jose, CA, USA",
+      "date": "2016-05",
+      "year": 2016
+    },
+    {
+      "id": "T3",
+      "title": "Text to 3D scene generation",
+      "details": "Vicarious",
+      "location": "Union City, CA, USA",
+      "date": "2016",
+      "year": 2016
+    },
+    {
+      "id": "T2",
+      "title": "Interactive scene design using natural language",
+      "details": "Natural Language Processing seminar, University of Southern California Information Sciences Institute",
+      "location": "Los Angeles, CA, USA",
+      "date": "2016-02",
+      "year": 2016
+    },
+    {
+      "id": "T1",
+      "title": "Interactive text to 3D scene design",
+      "details": "Natural Language Processing seminar, University of California Berkeley",
+      "location": "Berkeley, CA, USA",
+      "date": "2016-02",
+      "year": 2016
+    }
+  ]
+}

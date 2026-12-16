@@ -1,0 +1,54 @@
+---
+title: "Angel Xuan Chang - Talks"
+layout: "default"
+active_page: talks
+---
+
+{% include navbar.html %}
+
+{% include intro.html %}
+
+{%- comment -%}
+  Talks from _data/talks.json, grouped by "year" and kept in the file's
+  order. "date" may be YYYY, YYYY-MM or YYYY-MM-DD; it is shown as
+  "Mon D" / "Mon" (the year is already the heading). "location" may be null.
+{%- endcomment -%}
+{%- assign months = "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: "," -%}
+{%- assign talks_by_year = site.data.talks.talks | group_by: "year" %}
+
+<div class="row">
+  <div class="col-sm-12">
+    <div class="panel panel-default">
+      <div class="panel-heading">
+        <h2>{{ site.data.talks.section | escape }}</h2>
+        <ul>
+        {%- for group in talks_by_year %}
+          <li class="oneline-li"><a href="#talks-{{ group.name }}">{{ group.name }}</a></li>
+        {%- endfor %}
+        </ul>
+      </div>
+      <div class="panel-body">
+      {%- for group in talks_by_year %}
+        <div class="year" id="talks-{{ group.name }}">
+          <h3>{{ group.name }}</h3>
+          <ul class="talks">
+          {%- for t in group.items %}
+            {%- assign parts = t.date | split: "-" -%}
+            {%- assign when = "" -%}
+            {%- if parts.size > 1 -%}
+              {%- assign m = parts[1] | plus: 0 | minus: 1 -%}
+              {%- assign when = months[m] -%}
+              {%- if parts.size > 2 -%}{%- assign day = parts[2] | plus: 0 -%}{%- assign when = when | append: " " | append: day -%}{%- endif -%}
+            {%- endif %}
+            <li id="{{ t.id | escape }}">
+              <span class="red talk-title">{{ t.title | escape }}</span><br/>
+              {{ t.details | escape }}{% if t.location %}, {{ t.location | escape }}{% endif %}{% if when != "" %} <span class="text-muted">({{ when }})</span>{% endif %}
+            </li>
+          {%- endfor %}
+          </ul>
+        </div>
+      {%- endfor %}
+      </div>
+    </div>
+  </div>
+</div>
