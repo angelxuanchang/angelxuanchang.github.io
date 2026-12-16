@@ -13,3 +13,5 @@ _verify/out/
 .DS_Store
 _verify/.venv/
 _verify/baseline_fixed/
+__pycache__/
+*.pyc
