@@ -1,5 +1,5 @@
 {
-  "section": "Selected Invited Talks",
+  "section": "Talks",
   "talks": [
     {
       "id": "T54",
@@ -374,8 +374,8 @@
       "title": "Toward automatic generation of movies from text",
       "details": "Beijing Film Academy Round Table",
       "location": "Vancouver, BC, Canada",
-      "date": "2019-06",
-      "year": 2019
+      "date": "2018-08",
+      "year": 2018
     },
     {
       "id": "T7",
