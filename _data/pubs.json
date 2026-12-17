@@ -16,6 +16,9 @@
     "img": "files/fulldexart.mp4",
     "web": "https://3dlg-hcvc.github.io/fulldexart/",
     "pdf": "https://arxiv.org/abs/2612.19799",
+    "code": "https://github.com/3dlg-hcvc/fulldexart",
+    "data": "https://huggingface.co/datasets/3dlg-hcvc/fulldexart",
+    "video": "https://youtu.be/kqc4YMcqE8A",
     "venue": ["vision","preprint"],
     "tags": ["3d", "human-object-interaction", "latest"]
   },
@@ -295,7 +298,9 @@
     ],
     "text": "arXiv:2606.20946 [cs.CL]",
     "img": "files/vigil3d++.png",
+    "web": "https://3dlg-hcvc.github.io/vigil3dpp/",
     "pdf": "https://arxiv.org/abs/2606.20946",
+    "data": "https://huggingface.co/datasets/3dlg-hcvc/vigil3dpp",
     "venue": ["vision", "preprint"],
     "tags": ["3d", "vl", "latest"]
   },   
