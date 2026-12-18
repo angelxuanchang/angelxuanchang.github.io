@@ -161,7 +161,7 @@
     ],
     "text": "COLM 2026",
     "img": "files/selfplay.png",
-    "code": "https://anonymous.4open.science/r/Hallucination-Self-Play-50B5/README.md",
+    "code": "https://github.com/maybenotime/Hallucination_Self-Play",
     "pdf": "https://arxiv.org/abs/2607.07993",
     "venue": ["nlp", "conference"],
     "tags": ["llm", "hallucination", "self-play", "latest"]
@@ -263,6 +263,7 @@
     "text": "ACL 2026",
     "img": "files/persyn.png",
     "pdf": "https://arxiv.org/abs/2510.10925",
+    "code": "https://github.com/rattlesnakey/PerSyn",
     "venue": ["nlp", "conference"],
     "tags": ["llm", "distillation", "latest"]
   },    
