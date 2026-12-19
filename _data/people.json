@@ -219,7 +219,7 @@
     "name": "Rich Gossweiler",
     "web": "https://www.richgossweiler.place/"
   },
-  "christiane": {
+  "ChristianeFellbaum": {
     "name": "Christiane Fellbaum",
     "web": "https://www.cs.princeton.edu/~fellbaum/"
   },
@@ -231,7 +231,7 @@
     "name": "Vladlen Koltun",
     "web": "https://vladlen.info/"
   },
-  "grace": {
+  "GraceMuzny": {
     "name": "Grace Muzny",
     "web": "https://nlp.stanford.edu/~muzny/"
   },
@@ -646,7 +646,7 @@
   },
   "TommasoGalliena": {
     "name": "Tommaso Galliena",
-    "web": "https://scholar.google.com/citations?user=9aKwCo0AAAAJ&hl=en",
+    "web": "https://tommybsk.github.io/",
     "tags": ["alumni"],
     "alumni_group": ["visitor"],
     "alumni": [
@@ -1106,5 +1106,9 @@
   "RaoFu": {
     "name": "Rao Fu",
     "web": "https://freddierao.github.io/"
+  },
+  "QiminChen": {
+    "name": "Qimin Chen",
+    "web": "https://qiminchen.github.io/"
   }
 }

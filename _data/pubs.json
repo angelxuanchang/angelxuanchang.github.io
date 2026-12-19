@@ -1,6 +1,22 @@
 [
   {
     "date": "2026-12",
+    "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+    "authors": [
+      "TommasoGalliena",
+      "AustinWang",
+      "angel"
+    ],
+    "text": "arXiv:2612.19799 [cs.CV]",
+    "img": "files/atom.png",
+    "web": "https://3dlg-hcvc.github.io/atom",
+    "pdf": "https://arxiv.org/abs/2612.29421",
+    "code": "https://github.com/3dlg-hcvc/atom",
+    "venue": ["vision", "preprint"],
+    "tags": ["3d", "tokenization", "mae", "latest"]
+  },
+  {
+    "date": "2026-12",
     "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
     "authors": [
       "DenysIliash",
@@ -203,6 +219,25 @@
     "data": "https://data.dtu.dk/articles/dataset/FDI_16_Crown_Dataset/35039497",
     "venue": ["medical", "conference"],
     "tags": ["3d", "dental", "generation", "latest"]
+  },
+  {
+    "date":"2026-09",
+    "title": "Function2Scene: 3D Indoor Scene Layout from Functional Specifications",
+    "text": "ECCV 2026 FAI Workshop, arXiv:2605.30819 [cs.CV]",
+    "authors": [ 
+      "RuiqiWang", 
+      "QiminChen", 
+      "DanielRitchie", 
+      "angel", 
+      "manolis", 
+      "KaiWang", 
+      "HaoRichardZhang" ],
+    "img": "files/function2scene.png",
+    "web": "https://function2scene.github.io/",
+    "pdf": "https://arxiv.org/pdf/2605.30819",
+    "demo": "https://function2scene.github.io/viewer.html",
+    "venue": ["vision", "preprint", "workshop"],
+    "tags": ["3d", "scene", "generation", "latest"]
   },
   {
     "date": "2026-08",
@@ -1669,7 +1704,7 @@
       "RishiMago",
       "PranavKrishna",
       "manolis",
-      "christiane"
+      "ChristianeFellbaum"
     ],
     "text": "Proceedings of Global WordNet Conference 2018",
     "pdf": "http://compling.hss.ntu.edu.sg/events/2018-gwc/pdfs/GWC2018_paper_66.pdf",
@@ -1785,7 +1820,7 @@
     "date": "2017-04",
     "title": "A Two-stage Sieve Approach to Quote Attribution",
     "authors": [
-      "grace",
+      "GraceMuzny",
       "MichaelFang",
       "angel",
       "danj"
